@@ -181,6 +181,7 @@
           export PATH="$ANDROID_HOME/platform-tools:$PATH"
           export GIO_EXTRA_MODULES="${glib-networking}/lib/gio/modules''${GIO_EXTRA_MODULES:+:$GIO_EXTRA_MODULES}"
           export XDG_DATA_DIRS="${gsettings-desktop-schemas}/share/gsettings-schemas/${gsettings-desktop-schemas.name}:${gtk3}/share/gsettings-schemas/${gtk3.name}''${XDG_DATA_DIRS:+:$XDG_DATA_DIRS}"
+          export LD_LIBRARY_PATH="${lib.makeLibraryPath [sqlite]}''${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
         '';
       };
     });
